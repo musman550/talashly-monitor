@@ -9,7 +9,7 @@ Tiny repo whose only job: **ping your Talashly server on a schedule and alert yo
 <!-- AUTO-SEO:START -->
 > **Summary:** The workflow pings the specified URLs every 10 minutes. If a ping fails, it opens a GitHub issue and keeps commenting until the server recovers, then closes the issue.
 
-**Keywords:** github-actions · render · schedule · ping · alert · health-check · oracle-cloud · free-service
+**Keywords:** github-actions · shell · render · schedule · ping · alert · health-check · oracle-cloud · free-service
 
 ### FAQ
 
