@@ -40,3 +40,15 @@ Yes, the workflow pings every 10 minutes, which is frequent enough to wake a Ren
 - **Render free sleeps after 15 min** of no traffic. An hourly ping is too rare; use every 10 minutes. GitHub says scheduled runs can be delayed (often 5-20 min under load) or skipped, so this is *best effort*: a service may still sleep sometimes. Render also gives 750 free hours per month per workspace and wipes the disk on restart.
 - GitHub disables scheduled workflows after 60 days without repo activity (public repos). The `push` trigger and an occasional commit re-arm it; check the Actions tab if alerts stop.
 - Email goes only to you (and watchers). For phone alerts install the GitHub mobile app and keep notifications on.
+
+<!-- BRANDING:START -->
+
+---
+
+🌐 Website: [musfiraai.com](https://musfiraai.com/)
+
+* ▶️ YouTube: [Automate With Musfira AI](https://www.youtube.com/@automatewithmusfiraai)
+* 💼 LinkedIn: [Musfira AI](https://www.linkedin.com/in/musfira-ai-b3218b39b)
+* 📸 Instagram: [@musma_n55](https://instagram.com/musma_n55)
+
+<!-- BRANDING:END -->
